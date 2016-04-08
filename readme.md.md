@@ -1,3 +1,3 @@
 Welcome to the ButterflyAndHurricane wiki!
 
-怎么整？
+http://note.youdao.com/share/?id=e79586c859ebc025522729d9eddd5243&type=note
